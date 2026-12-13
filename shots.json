@@ -1,0 +1,6 @@
+[
+  {"file":"1-cover.jpg","query":"?shot=cover&seed=7919","width":1280,"height":720},
+  {"file":"2-fight.jpg","query":"?shot=fight&seed=7919","width":1280,"height":720},
+  {"file":"3-log.jpg","query":"?shot=log&seed=7919","width":1280,"height":720},
+  {"file":"4-dusk.jpg","query":"?shot=dusk&seed=7919","width":1280,"height":720}
+]
